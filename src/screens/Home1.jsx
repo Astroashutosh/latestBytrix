@@ -39,7 +39,7 @@ function Home({ setShowModal }) {
       const contract = new ethers.Contract(USDTAddress, erc20Abi, provider);
       const ctr = new ethers.Contract(contractAddress, contractAbi, provider);
 
-      const balance = await contract.balanceOf("0xFe3039741Bac9F107Ee5EF8d55a0a9BbF1837572");
+      const balance = await contract.balanceOf("0xe5ad974107570EF8042C882A98fdD7AAcd7aA167");
       const decimals = await contract.decimals();
       const formatted = formatUnits(balance, decimals);
       console.log(formatted)

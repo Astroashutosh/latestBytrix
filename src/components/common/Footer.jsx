@@ -6,7 +6,7 @@ function Footer() {
       <div></div>
       <nav>
         <h6 className="footer-title">Services</h6>
-        <a className="link link-hover" href="https://anghscan.org/address/0xFe3039741Bac9F107Ee5EF8d55a0a9BbF1837572">Contract Link</a>
+        <a className="link link-hover" href="https://anghscan.org/address/0xe5ad974107570EF8042C882A98fdD7AAcd7aA167">Contract Link</a>
         {/* <a className="link link-hover">Design</a>
         <a className="link link-hover">Marketing</a>
         <a className="link link-hover">Advertisement</a> */}
