@@ -36,7 +36,7 @@ function Home({ setShowModal }) {
       const provider = new ethers.JsonRpcProvider(
         "https://rpc.anghscan.org/"
       );
-      console.log(provider)
+      // console.log(provider)
       const contract = new ethers.Contract(USDTAddress, erc20Abi, provider);
       const ctr = new ethers.Contract(contractAddress, contractAbi, provider);
 

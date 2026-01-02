@@ -58,7 +58,7 @@ function FriendAddress({ stats }) {
 
         const todayIncomeInt = formatEther(sum);
 
-        console.log("Today Income:", todayIncomeInt);
+        // console.log("Today Income:", todayIncomeInt);
 
         setTodayIncome(todayIncomeInt);
 

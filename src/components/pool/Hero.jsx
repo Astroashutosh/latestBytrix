@@ -19,7 +19,6 @@ function Hero({ showModal, setUserStats, setData }) {
   ];
 
   const [dataBox, setDataBox] = useState(defaultPlans);
-
   const { ref } = useParams();
   const [amount, setAmount] = useState("");
   const [selectedBox, setSelectedBox] = useState(defaultPlans[0]);

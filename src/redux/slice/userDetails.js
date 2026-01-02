@@ -10,7 +10,7 @@ const initialState = {
   contractAddress: "0xe5ad974107570EF8042C882A98fdD7AAcd7aA167",
 
   // savingContractAddress: "0xDA35C37Ae8e155FADd567D439C1390020f11dF87",
-  savingContractAddress: "0x4ca5EbEd1024C077174062c2212bCb9C0Bf61e88",
+  savingContractAddress: "0xc6a037F049c7fE2b061D0b9004a1017b937Fdac7",
 
   leaseConstractAddress: "0xBA44B2D68536035e6e019E68584570E3Ed084905",
   companyWalletAddress: "0xcb79720F6C6155cd8e56f34DA5BBc33ba6C53E8e",
